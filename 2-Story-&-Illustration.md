@@ -3,4 +3,5 @@
   The stories are mostly from the original novel "Kim Ji-young, Born 1982". In a chronological order, it tells the stories of Ji-young from her childhood to her marriage.
 
 * ### Illustration
-  
+  #### ![Illustrations](https://kikijinqili.github.io/Capstone2020/Blog/IMG_0277.jpg)
+  For now
