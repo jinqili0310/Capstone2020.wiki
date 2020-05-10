@@ -1,4 +1,4 @@
 * ### More pixel art illustrations
   #### <img src="https://kikijinqili.github.io/Capstone2020/Blog/pixel1.png" width="300"> <img src="https://kikijinqili.github.io/Capstone2020/life-of-jiyoung/assets/p1s2s0.png" width="300"> <img src="https://kikijinqili.github.io/Capstone2020/life-of-jiyoung/assets/p1s3s0.png" width="300"> 
   #### <img src="https://kikijinqili.github.io/Capstone2020/Blog/pixel2.png" width="300"> <img src="https://kikijinqili.github.io/Capstone2020/life-of-jiyoung/assets/p2s5s0.png" width="300"> <img src="https://kikijinqili.github.io/Capstone2020/life-of-jiyoung/assets/p2s7s0.png" width="300">
-  This week, I created some more pixel art illustrations for part 1 and part 2 of the story. I hope they'll look nice on the website and I'll test some pixel arts using PIXI.js next week.
+  I created some more pixel art illustrations for part 1 and part 2 of the story. I hope they'll look nice on the website and I'll test some pixel arts using PIXI.js next week.
