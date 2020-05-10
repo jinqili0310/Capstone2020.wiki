@@ -1,3 +1,0 @@
-* ### Change the style of illustration
-  #### ![new pixel art](https://kikijinqili.github.io/Capstone2020/Blog/pixel0.png)
-  Two week before, I tested the previous illustrations on a ReactJS page and it looked weird to me. I was looking for a new way to illustrate in these weeks and finally found that pixel art might be a good choice. So I tried to make some simple pixel arts like the image above shows.
