@@ -6,5 +6,5 @@
 * ### [3/5 - 3/18 | More pixel art illustrations](https://github.com/kikijinqili/Capstone2020/wiki/6-More-pixel-art-illustrations)
 * ### [3/17 - 3/23 | Intro page](https://github.com/kikijinqili/Capstone2020/wiki/7-Intro-page)
 * ### [3/24 - 4/6 | Finish illustrating & Add bubbles for dialogs](https://github.com/kikijinqili/Capstone2020/wiki/8-Finish-illustrating-&-Add-bubbles-for-dialogs)
-* ### [4/7 - 4/20 | 
-* ### [4/21 - 4/27 
+* ### [4/7 - 4/20 | Finish coding & Find related research reports](https://github.com/kikijinqili/Capstone2020/wiki/9-Finish-coding-&-Find-related-research-reports)
+* ### [4/21 - 4/27 | User testing & Finalize the website](https://github.com/kikijinqili/Capstone2020/wiki/10-User-testing-&-Finalize-the-website)
