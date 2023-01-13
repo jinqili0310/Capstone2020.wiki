@@ -1,3 +1,3 @@
 * ### Intro page
-  #### ![intro](https://kikijinqili.github.io/Capstone2020/Blog/intro.png)
+  #### ![intro](https://jinqili0310.github.io/Capstone2020/Blog/intro.png)
   This week I tested some pixel art illustrations for the intro page. It looks better than the previous illustrations. It spent me a lot of time on making the loop of the images work smoothly but I'm happy to see it work. 'Shelter in place' makes me not as productive as before but I think I'll get used to working from home soon.
